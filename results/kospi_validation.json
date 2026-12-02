@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-01T22:37:27",
+  "generated_at": "2026-12-02T15:30:23",
   "source": "real",
   "horizon_days": 20,
   "label_definition": "20거래일 후 KOSPI 종가 수익률",
   "date_range": [
     "2016-08-11",
-    "2026-10-30"
+    "2026-12-02"
   ],
   "significant_factor_count": 3,
   "factor_ic": [
     {
       "key": "_composite",
       "label": "종합점수",
-      "ic": 0.0669,
-      "rank_ic": 0.0662,
-      "t_stat": 3.31,
+      "ic": 0.0779,
+      "rank_ic": 0.0781,
+      "t_stat": 3.92,
       "significant": true,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": false
     },
     {
       "key": "earnings",
       "label": "기업실적",
-      "ic": 0.0988,
-      "rank_ic": 0.1084,
-      "t_stat": 5.43,
+      "ic": 0.1154,
+      "rank_ic": 0.1222,
+      "t_stat": 6.16,
       "significant": true,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": false
     },
     {
       "key": "technical",
       "label": "기술적",
-      "ic": 0.0956,
-      "rank_ic": 0.0705,
-      "t_stat": 3.52,
+      "ic": 0.1137,
+      "rank_ic": 0.0852,
+      "t_stat": 4.28,
       "significant": true,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": false
     },
     {
       "key": "macro",
       "label": "거시",
-      "ic": -0.0381,
-      "rank_ic": -0.0458,
-      "t_stat": -2.28,
+      "ic": -0.0418,
+      "rank_ic": -0.0482,
+      "t_stat": -2.41,
       "significant": true,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": false
     },
     {
       "key": "korea",
       "label": "한국경제",
-      "ic": 0.0312,
-      "rank_ic": 0.0368,
-      "t_stat": 1.84,
+      "ic": 0.0253,
+      "rank_ic": 0.0334,
+      "t_stat": 1.67,
       "significant": false,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": true
     },
     {
@@ -66,7 +66,7 @@
       "rank_ic": 0.0,
       "t_stat": 0.0,
       "significant": false,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": true
     },
     {
@@ -76,7 +76,7 @@
       "rank_ic": 0.0,
       "t_stat": 0.0,
       "significant": false,
-      "n": 2484,
+      "n": 2507,
       "removal_candidate": true
     }
   ],
@@ -84,31 +84,31 @@
     "bucket_table": [
       {
         "bucket": "<40",
-        "n": 374,
-        "avg_fwd_return": 0.0131,
-        "median_fwd_return": 0.0098,
-        "up_ratio": 0.5802
+        "n": 382,
+        "avg_fwd_return": 0.0109,
+        "median_fwd_return": 0.0083,
+        "up_ratio": 0.5681
       },
       {
         "bucket": "40–45",
-        "n": 190,
-        "avg_fwd_return": -0.0036,
-        "median_fwd_return": 0.0002,
-        "up_ratio": 0.5053
+        "n": 197,
+        "avg_fwd_return": -0.0074,
+        "median_fwd_return": -0.0026,
+        "up_ratio": 0.4873
       },
       {
         "bucket": "45–50",
-        "n": 246,
-        "avg_fwd_return": 0.0126,
-        "median_fwd_return": 0.0147,
-        "up_ratio": 0.5813
+        "n": 248,
+        "avg_fwd_return": 0.0106,
+        "median_fwd_return": 0.0142,
+        "up_ratio": 0.5766
       },
       {
         "bucket": "50–55",
-        "n": 331,
-        "avg_fwd_return": -0.0004,
-        "median_fwd_return": 0.0069,
-        "up_ratio": 0.5378
+        "n": 337,
+        "avg_fwd_return": -0.0039,
+        "median_fwd_return": 0.0055,
+        "up_ratio": 0.5282
       },
       {
         "bucket": "55–60",
@@ -1369,11 +1369,23 @@
       {
         "score": 52.7,
         "fwd": -0.2037
+      },
+      {
+        "score": 49.3,
+        "fwd": -0.2364
+      },
+      {
+        "score": 40.5,
+        "fwd": -0.1165
+      },
+      {
+        "score": 43.3,
+        "fwd": -0.1089
       }
     ],
-    "n": 2484,
-    "composite_ic": 0.0669,
-    "composite_rank_ic": 0.0662
+    "n": 2507,
+    "composite_ic": 0.0779,
+    "composite_rank_ic": 0.0781
   },
   "note": "20일 라벨은 겹쳐서(overlapping) 자기상관이 있어 단순 t-통계량은 과대평가 가능(엄밀히 Newey-West 필요). 과거 관계가 미래를 보장하지 않음."
 }
