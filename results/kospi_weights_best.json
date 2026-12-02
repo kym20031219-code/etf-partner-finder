@@ -18,13 +18,13 @@
       "valuation": 0.1442169237198282,
       "technical": 0.11596411931367741
     },
-    "ic_train": 0.1616,
-    "ic_val": 0.1547,
-    "ic_full": 0.1804,
-    "hit_val": 0.6145,
-    "baseline_ic_val": 0.0859,
-    "n_train": 1588,
-    "n_val": 856
+    "ic_train": 0.1633,
+    "ic_val": 0.1746,
+    "ic_full": 0.1803,
+    "hit_val": 0.5914,
+    "baseline_ic_val": 0.0911,
+    "n_train": 1603,
+    "n_val": 864
   },
   "by_horizon": {
     "20": {
@@ -36,13 +36,13 @@
         "valuation": 0.21529216233228224,
         "technical": 0.09495476135871755
       },
-      "ic_train": 0.0322,
-      "ic_val": 0.1422,
-      "ic_full": 0.0917,
-      "hit_val": 0.5816,
-      "baseline_ic_val": 0.1022,
-      "n_train": 1614,
-      "n_val": 870
+      "ic_train": 0.0335,
+      "ic_val": 0.193,
+      "ic_full": 0.105,
+      "hit_val": 0.5854,
+      "baseline_ic_val": 0.15,
+      "n_train": 1629,
+      "n_val": 878
     },
     "40": {
       "weights": {
@@ -53,13 +53,13 @@
         "valuation": 0.14024188682314534,
         "technical": 0.1158322698871738
       },
-      "ic_train": 0.095,
-      "ic_val": 0.1644,
-      "ic_full": 0.1434,
-      "hit_val": 0.5933,
-      "baseline_ic_val": 0.0766,
-      "n_train": 1601,
-      "n_val": 863
+      "ic_train": 0.0952,
+      "ic_val": 0.1986,
+      "ic_full": 0.1485,
+      "hit_val": 0.5786,
+      "baseline_ic_val": 0.1081,
+      "n_train": 1616,
+      "n_val": 871
     },
     "60": {
       "weights": {
@@ -70,13 +70,13 @@
         "valuation": 0.1442169237198282,
         "technical": 0.11596411931367741
       },
-      "ic_train": 0.1616,
-      "ic_val": 0.1547,
-      "ic_full": 0.1804,
-      "hit_val": 0.6145,
-      "baseline_ic_val": 0.0859,
-      "n_train": 1588,
-      "n_val": 856
+      "ic_train": 0.1633,
+      "ic_val": 0.1746,
+      "ic_full": 0.1803,
+      "hit_val": 0.5914,
+      "baseline_ic_val": 0.0911,
+      "n_train": 1603,
+      "n_val": 864
     }
   },
   "default_weights": {
@@ -89,11 +89,11 @@
   },
   "source": "real",
   "samples": 4000,
-  "panel_rows": 2504,
+  "panel_rows": 2527,
   "date_range": [
     "2016-08-11",
-    "2026-10-30"
+    "2026-12-02"
   ],
-  "generated_at": "2026-11-01T22:16:51",
+  "generated_at": "2026-12-02T15:16:13",
   "note": "단기 지수 예측 IC 는 본질적으로 작다(0.05~0.15면 유의미). 합성 데이터 결과는 참고 불가. 미래수익 보장 아님."
 }
