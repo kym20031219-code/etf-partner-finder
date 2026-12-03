@@ -1,56 +1,44 @@
 {
-  "generated_at": "2026-12-02T19:01:26",
+  "generated_at": "2026-12-03T22:42:40",
   "source": "real",
   "market_regime": false,
   "candidates": [],
   "watch": [
     {
-      "code": "003490",
-      "date": "2026-12-02",
-      "close": 30750.0,
-      "ma20": 31027.5,
-      "rsi": 52.3,
-      "dist_pct": -0.9,
+      "code": "294870",
+      "date": "2026-12-03",
+      "close": 24650.0,
+      "ma20": 23970.0,
+      "rsi": 57.4,
+      "dist_pct": 2.8,
       "tier": "watch",
-      "stop": 28597.5,
-      "target": 35362.5,
-      "name": "대한항공"
+      "stop": 22924.5,
+      "target": 28347.5,
+      "name": "IPARK현대산업개발"
     },
     {
-      "code": "028050",
-      "date": "2026-12-02",
-      "close": 61600.0,
-      "ma20": 62300.0,
-      "rsi": 53.3,
-      "dist_pct": -1.1,
+      "code": "058850",
+      "date": "2026-12-03",
+      "close": 2365.0,
+      "ma20": 2292.5,
+      "rsi": 63.1,
+      "dist_pct": 3.2,
       "tier": "watch",
-      "stop": 57288.0,
-      "target": 70840.0,
-      "name": "삼성E&A"
+      "stop": 2199.45,
+      "target": 2719.75,
+      "name": "KTcs"
     },
     {
-      "code": "068270",
-      "date": "2026-12-02",
-      "close": 222000.0,
-      "ma20": 212850.0,
-      "rsi": 65.1,
-      "dist_pct": 4.3,
+      "code": "058860",
+      "date": "2026-12-03",
+      "close": 2690.0,
+      "ma20": 2605.0,
+      "rsi": 61.9,
+      "dist_pct": 3.3,
       "tier": "watch",
-      "stop": 206460.0,
-      "target": 255300.0,
-      "name": "셀트리온"
-    },
-    {
-      "code": "326030",
-      "date": "2026-12-02",
-      "close": 93400.0,
-      "ma20": 89095.0,
-      "rsi": 62.0,
-      "dist_pct": 4.8,
-      "tier": "watch",
-      "stop": 86862.0,
-      "target": 107410.0,
-      "name": "SK바이오팜"
+      "stop": 2501.7,
+      "target": 3093.5,
+      "name": "KTis"
     }
   ]
 }
