@@ -1,56 +1,68 @@
 {
-  "generated_at": "2026-12-07T05:01:56",
+  "generated_at": "2026-12-07T16:45:07",
   "source": "real",
   "market_regime": false,
   "candidates": [],
   "watch": [
     {
-      "code": "001940",
+      "code": "068270",
       "date": "2026-12-07",
-      "close": 27550.0,
-      "ma20": 27500.0,
-      "rsi": 53.7,
-      "dist_pct": 0.2,
-      "tier": "watch",
-      "stop": 25621.5,
-      "target": 31682.5,
-      "name": "KISCO홀딩스"
-    },
-    {
-      "code": "058850",
-      "date": "2026-12-07",
-      "close": 2335.0,
-      "ma20": 2300.75,
-      "rsi": 58.8,
-      "dist_pct": 1.5,
-      "tier": "watch",
-      "stop": 2171.55,
-      "target": 2685.25,
-      "name": "KTcs"
-    },
-    {
-      "code": "058860",
-      "date": "2026-12-07",
-      "close": 2665.0,
-      "ma20": 2621.5,
-      "rsi": 58.2,
+      "close": 217500.0,
+      "ma20": 213775.0,
+      "rsi": 59.0,
       "dist_pct": 1.7,
       "tier": "watch",
-      "stop": 2478.45,
-      "target": 3064.75,
-      "name": "KTis"
+      "stop": 202275.0,
+      "target": 250125.0,
+      "name": "셀트리온"
     },
     {
-      "code": "294870",
+      "code": "128940",
       "date": "2026-12-07",
-      "close": 25450.0,
-      "ma20": 24100.0,
-      "rsi": 61.8,
-      "dist_pct": 5.6,
+      "close": 479500.0,
+      "ma20": 467300.0,
+      "rsi": 55.9,
+      "dist_pct": 2.6,
       "tier": "watch",
-      "stop": 23668.5,
-      "target": 29267.5,
-      "name": "IPARK현대산업개발"
+      "stop": 445935.0,
+      "target": 551425.0,
+      "name": "한미약품"
+    },
+    {
+      "code": "326030",
+      "date": "2026-12-07",
+      "close": 92000.0,
+      "ma20": 89470.0,
+      "rsi": 58.1,
+      "dist_pct": 2.8,
+      "tier": "watch",
+      "stop": 85560.0,
+      "target": 105800.0,
+      "name": "SK바이오팜"
+    },
+    {
+      "code": "003490",
+      "date": "2026-12-07",
+      "close": 32200.0,
+      "ma20": 31292.5,
+      "rsi": 59.6,
+      "dist_pct": 2.9,
+      "tier": "watch",
+      "stop": 29946.0,
+      "target": 37030.0,
+      "name": "대한항공"
+    },
+    {
+      "code": "032640",
+      "date": "2026-12-07",
+      "close": 15760.0,
+      "ma20": 15114.5,
+      "rsi": 59.4,
+      "dist_pct": 4.3,
+      "tier": "watch",
+      "stop": 14656.8,
+      "target": 18124.0,
+      "name": "LG유플러스"
     }
   ]
 }
