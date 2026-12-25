@@ -1,68 +1,44 @@
 {
-  "generated_at": "2026-12-24T04:00:52",
+  "generated_at": "2026-12-25T03:47:18",
   "source": "real",
   "market_regime": false,
   "candidates": [],
   "watch": [
     {
-      "code": "001940",
+      "code": "032640",
       "date": "2026-12-24",
-      "close": 27400.0,
-      "ma20": 27437.5,
-      "rsi": 52.2,
-      "dist_pct": -0.1,
+      "close": 15000.0,
+      "ma20": 15007.5,
+      "rsi": 49.4,
+      "dist_pct": -0.0,
       "tier": "watch",
-      "stop": 25482.0,
-      "target": 31510.0,
-      "name": "KISCO홀딩스"
+      "stop": 13950.0,
+      "target": 17250.0,
+      "name": "LG유플러스"
     },
     {
-      "code": "097950",
+      "code": "352820",
       "date": "2026-12-24",
-      "close": 186700.0,
-      "ma20": 186990.0,
-      "rsi": 53.8,
-      "dist_pct": -0.2,
-      "tier": "watch",
-      "stop": 173631.0,
-      "target": 214705.0,
-      "name": "CJ제일제당"
-    },
-    {
-      "code": "035000",
-      "date": "2026-12-24",
-      "close": 6470.0,
-      "ma20": 6487.5,
-      "rsi": 53.6,
-      "dist_pct": -0.3,
-      "tier": "watch",
-      "stop": 6017.1,
-      "target": 7440.5,
-      "name": "HS애드"
-    },
-    {
-      "code": "058860",
-      "date": "2026-12-24",
-      "close": 2745.0,
-      "ma20": 2708.5,
-      "rsi": 61.7,
-      "dist_pct": 1.3,
-      "tier": "watch",
-      "stop": 2552.85,
-      "target": 3156.75,
-      "name": "KTis"
-    },
-    {
-      "code": "006840",
-      "date": "2026-12-24",
-      "close": 8380.0,
-      "ma20": 8496.0,
-      "rsi": 52.2,
+      "close": 176600.0,
+      "ma20": 179045.0,
+      "rsi": 51.2,
       "dist_pct": -1.4,
       "tier": "watch",
-      "stop": 7793.4,
-      "target": 9637.0,
-      "name": "AK홀딩스"
+      "stop": 164238.0,
+      "target": 203090.0,
+      "name": "하이브"
+    },
+    {
+      "code": "323410",
+      "date": "2026-12-24",
+      "close": 21800.0,
+      "ma20": 22207.5,
+      "rsi": 51.1,
+      "dist_pct": -1.8,
+      "tier": "watch",
+      "stop": 20274.0,
+      "target": 25070.0,
+      "name": "카카오뱅크"
     },
     {
       "code": "011200",
@@ -77,52 +53,16 @@
       "name": "HMM"
     },
     {
-      "code": "002460",
+      "code": "068270",
       "date": "2026-12-24",
-      "close": 11260.0,
-      "ma20": 11000.0,
-      "rsi": 58.4,
-      "dist_pct": 2.4,
+      "close": 212000.0,
+      "ma20": 217375.0,
+      "rsi": 48.6,
+      "dist_pct": -2.5,
       "tier": "watch",
-      "stop": 10471.8,
-      "target": 12949.0,
-      "name": "HS화성"
-    },
-    {
-      "code": "00104K",
-      "date": "2026-12-24",
-      "close": 125000.0,
-      "ma20": 128710.0,
-      "rsi": 50.6,
-      "dist_pct": -2.9,
-      "tier": "watch",
-      "stop": 116250.0,
-      "target": 143750.0,
-      "name": "CJ4우(전환)"
-    },
-    {
-      "code": "000590",
-      "date": "2026-12-24",
-      "close": 75600.0,
-      "ma20": 72460.0,
-      "rsi": 59.6,
-      "dist_pct": 4.3,
-      "tier": "watch",
-      "stop": 70308.0,
-      "target": 86940.0,
-      "name": "CS홀딩스"
-    },
-    {
-      "code": "012030",
-      "date": "2026-12-24",
-      "close": 2510.0,
-      "ma20": 2397.0,
-      "rsi": 55.6,
-      "dist_pct": 4.7,
-      "tier": "watch",
-      "stop": 2334.3,
-      "target": 2886.5,
-      "name": "DB"
+      "stop": 197160.0,
+      "target": 243800.0,
+      "name": "셀트리온"
     }
   ]
 }
