@@ -2,7 +2,7 @@
   "as_of": "2026-12-24",
   "kospi_close": 5248.66,
   "kospi_change_pct": 0.48,
-  "score": 48.4,
+  "score": 47.3,
   "bias": "중립",
   "confidence": "낮음",
   "outlook": "단기 코스피는 뚜렷한 방향성이 약한 중립 국면입니다. 버팀목: 밸류에이션, 거시. 역풍: 기업실적, 수급.",
@@ -15,31 +15,31 @@
       "icon": "🌎",
       "desc": "미 증시·VIX·금리·환율로 본 글로벌 위험선호",
       "weight": 0.08,
-      "score": 57.9,
-      "bias": "중립-강세",
+      "score": 56.6,
+      "bias": "중립",
       "signals": [
         {
           "name": "미 S&P500 추세",
-          "detail": "50일선 대비 -0.4%",
-          "score": 45.5,
+          "detail": "50일선 대비 +0.3%",
+          "score": 53.4,
           "available": true
         },
         {
           "name": "VIX(변동성)",
-          "detail": "15.4",
-          "score": 87.3,
+          "detail": "14.8",
+          "score": 90.4,
           "available": true
         },
         {
           "name": "미 10년 국채금리",
-          "detail": "5.03% (+3% / 20일)",
-          "score": 37.1,
+          "detail": "5.03% (+4% / 20일)",
+          "score": 31.0,
           "available": true
         },
         {
           "name": "달러/원 환율",
-          "detail": "1,333 (-0.7% / 20일)",
-          "score": 61.8,
+          "detail": "1,342 (-0.1% / 20일)",
+          "score": 51.7,
           "available": true
         }
       ],
@@ -52,19 +52,19 @@
       "icon": "🇰🇷",
       "desc": "원화·중국 경기·코스닥·반도체 상대강도",
       "weight": 0.081,
-      "score": 56.4,
+      "score": 45.0,
       "bias": "중립",
       "signals": [
         {
           "name": "원화 강도(1년 범위)",
-          "detail": "환율 상위 10%ile",
-          "score": 89.6,
+          "detail": "환율 상위 19%ile",
+          "score": 80.8,
           "available": true
         },
         {
           "name": "중국 증시 모멘텀",
-          "detail": "+3.1% / 20일",
-          "score": 75.6,
+          "detail": "-1.4% / 20일",
+          "score": 38.7,
           "available": true
         },
         {
@@ -237,8 +237,8 @@
   "weekly_change": {
     "ref_date": "2026-12-17",
     "score_prev": 40.8,
-    "score_now": 48.4,
-    "score_delta": 7.6,
+    "score_now": 47.3,
+    "score_delta": 6.5,
     "factors": [
       {
         "key": "valuation",
@@ -268,9 +268,17 @@
         "key": "macro",
         "label": "거시",
         "icon": "🌎",
-        "score_now": 57.9,
+        "score_now": 56.6,
         "score_prev": 38.3,
-        "contrib_delta": 1.57
+        "contrib_delta": 1.46
+      },
+      {
+        "key": "korea",
+        "label": "한국경제",
+        "icon": "🇰🇷",
+        "score_now": 45.0,
+        "score_prev": 60.5,
+        "contrib_delta": -1.26
       },
       {
         "key": "technical",
@@ -279,16 +287,8 @@
         "score_now": 45.1,
         "score_prev": 36.8,
         "contrib_delta": 0.96
-      },
-      {
-        "key": "korea",
-        "label": "한국경제",
-        "icon": "🇰🇷",
-        "score_now": 56.4,
-        "score_prev": 60.5,
-        "contrib_delta": -0.33
       }
     ]
   },
-  "generated_at": "2026-12-24T14:23:12"
+  "generated_at": "2026-12-25T14:18:38"
 }
