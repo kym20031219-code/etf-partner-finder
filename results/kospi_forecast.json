@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-28",
-  "kospi_close": 5139.09,
-  "kospi_change_pct": -2.05,
+  "as_of": "2026-12-29",
+  "kospi_close": 5238.44,
+  "kospi_change_pct": 1.93,
   "score": 47.3,
   "bias": "중립",
   "confidence": "낮음",
@@ -15,31 +15,31 @@
       "icon": "🌎",
       "desc": "미 증시·VIX·금리·환율로 본 글로벌 위험선호",
       "weight": 0.08,
-      "score": 55.9,
+      "score": 56.8,
       "bias": "중립",
       "signals": [
         {
           "name": "미 S&P500 추세",
           "detail": "50일선 대비 +0.1%",
-          "score": 51.1,
+          "score": 51.3,
           "available": true
         },
         {
           "name": "VIX(변동성)",
-          "detail": "16.0",
-          "score": 84.3,
+          "detail": "15.7",
+          "score": 85.6,
           "available": true
         },
         {
           "name": "미 10년 국채금리",
-          "detail": "5.03% (+4% / 20일)",
-          "score": 31.0,
+          "detail": "5.04% (+2% / 20일)",
+          "score": 39.7,
           "available": true
         },
         {
           "name": "달러/원 환율",
-          "detail": "1,338 (-0.4% / 20일)",
-          "score": 57.0,
+          "detail": "1,331 (-0.0% / 20일)",
+          "score": 50.5,
           "available": true
         }
       ],
@@ -52,30 +52,30 @@
       "icon": "🇰🇷",
       "desc": "원화·중국 경기·코스닥·반도체 상대강도",
       "weight": 0.081,
-      "score": 42.3,
-      "bias": "중립-약세",
+      "score": 52.4,
+      "bias": "중립",
       "signals": [
         {
           "name": "원화 강도(1년 범위)",
-          "detail": "환율 상위 13%ile",
-          "score": 86.8,
+          "detail": "환율 상위 8%ile",
+          "score": 91.6,
           "available": true
         },
         {
           "name": "중국 증시 모멘텀",
-          "detail": "-1.4% / 20일",
-          "score": 38.7,
+          "detail": "-2.5% / 20일",
+          "score": 29.3,
           "available": true
         },
         {
           "name": "코스닥 상대강도",
-          "detail": "코스피 대비 -0.5%p",
-          "score": 43.8,
+          "detail": "코스피 대비 +3.1%p",
+          "score": 88.7,
           "available": true
         },
         {
           "name": "반도체 상대강도",
-          "detail": "코스피 대비 -11.7%p / 60일",
+          "detail": "코스피 대비 -11.4%p / 60일",
           "score": 0.0,
           "available": true
         }
@@ -94,19 +94,19 @@
       "signals": [
         {
           "name": "반도체 실적사이클",
-          "detail": "대표주 -36.5% / 60일 (기대 선반영)",
+          "detail": "대표주 -36.3% / 60일 (기대 선반영)",
           "score": 0.0,
           "available": true
         },
         {
           "name": "코스피 이익 방향",
-          "detail": "PER -12.7% / 20일",
+          "detail": "PER -16.2% / 20일",
           "score": 100.0,
           "available": true
         },
         {
           "name": "지수 중기추세(120일)",
-          "detail": "-32.8%",
+          "detail": "-35.2%",
           "score": 0.0,
           "available": true
         }
@@ -120,25 +120,25 @@
       "icon": "💰",
       "desc": "외국인·기관 순매수 방향과 강도",
       "weight": 0.351,
-      "score": 46.1,
+      "score": 43.4,
       "bias": "중립",
       "signals": [
         {
           "name": "외국인 순매수(20일)",
-          "detail": "20일 누적 -80,026억",
-          "score": 30.3,
+          "detail": "20일 누적 -113,801억",
+          "score": 17.9,
           "available": true
         },
         {
           "name": "기관 순매수(20일)",
-          "detail": "20일 누적 +58,519억",
-          "score": 72.3,
+          "detail": "20일 누적 +67,876억",
+          "score": 77.9,
           "available": true
         },
         {
           "name": "외국인 단기(5일)",
-          "detail": "-14,482억",
-          "score": 35.7,
+          "detail": "-13,905억",
+          "score": 34.3,
           "available": true
         }
       ],
@@ -151,24 +151,24 @@
       "icon": "⚖️",
       "desc": "PER·PBR 역사적 백분위와 ERP",
       "weight": 0.144,
-      "score": 78.6,
+      "score": 77.6,
       "bias": "강세",
       "signals": [
         {
           "name": "PER 백분위(3년)",
-          "detail": "7.1배 · 상위 1%ile",
-          "score": 99.3,
+          "detail": "7.2배 · 상위 1%ile",
+          "score": 98.7,
           "available": true
         },
         {
           "name": "PBR 백분위(3년)",
-          "detail": "1.27배 · 상위 63%ile",
-          "score": 36.5,
+          "detail": "1.30배 · 상위 66%ile",
+          "score": 34.0,
           "available": true
         },
         {
           "name": "ERP(위험프리미엄)",
-          "detail": "+9.1%p (이익수익률−금리)",
+          "detail": "+8.8%p (이익수익률−금리)",
           "score": 100.0,
           "available": true
         }
@@ -182,49 +182,49 @@
       "icon": "📈",
       "desc": "추세·RSI·MACD·모멘텀·거래량·52주 위치",
       "weight": 0.116,
-      "score": 37.0,
+      "score": 38.9,
       "bias": "중립-약세",
       "signals": [
         {
           "name": "이평선 배열",
-          "detail": "역배열",
-          "score": 0.0,
+          "detail": "혼조",
+          "score": 33.3,
           "available": true
         },
         {
           "name": "60일선 이격",
-          "detail": "-6.1%",
-          "score": 0.0,
+          "detail": "-3.8%",
+          "score": 12.1,
           "available": true
         },
         {
           "name": "RSI(14)",
-          "detail": "47",
-          "score": 43.0,
+          "detail": "51",
+          "score": 51.4,
           "available": true
         },
         {
           "name": "MACD 히스토그램",
           "detail": "상방",
-          "score": 70.0,
+          "score": 71.0,
           "available": true
         },
         {
           "name": "20일 모멘텀",
-          "detail": "+4.5%",
-          "score": 95.4,
+          "detail": "+0.3%",
+          "score": 53.3,
           "available": true
         },
         {
           "name": "거래량 추세",
-          "detail": "5일/60일 0.78배",
-          "score": 28.1,
+          "detail": "5일/60일 0.77배",
+          "score": 27.4,
           "available": true
         },
         {
           "name": "52주 범위 위치",
-          "detail": "22%ile",
-          "score": 22.4,
+          "detail": "24%ile",
+          "score": 23.9,
           "available": true
         }
       ],
@@ -235,18 +235,18 @@
   "disclaimer": "본 전망 점수는 공개 시장데이터에 기반한 규칙 기반 참고 지표이며 매매 권유가 아닙니다. 전망은 불확실하며 언제든 빗나갈 수 있고, 본 시스템에는 어떤 자동 매수/매도 기능도 없습니다. 투자 판단과 책임은 전적으로 본인에게 있습니다.",
   "weights_optimized": true,
   "weekly_change": {
-    "ref_date": "2026-12-18",
-    "score_prev": 42.1,
+    "ref_date": "2026-12-21",
+    "score_prev": 44.1,
     "score_now": 47.3,
-    "score_delta": 5.2,
+    "score_delta": 3.2,
     "factors": [
       {
         "key": "valuation",
         "label": "밸류에이션",
         "icon": "⚖️",
-        "score_now": 78.6,
+        "score_now": 77.6,
         "score_prev": 50.0,
-        "contrib_delta": 4.12
+        "contrib_delta": 3.97
       },
       {
         "key": "earnings",
@@ -257,38 +257,38 @@
         "contrib_delta": 3.78
       },
       {
-        "key": "korea",
-        "label": "한국경제",
-        "icon": "🇰🇷",
-        "score_now": 42.3,
-        "score_prev": 62.2,
-        "contrib_delta": -1.61
-      },
-      {
         "key": "flows",
         "label": "수급",
         "icon": "💰",
-        "score_now": 46.1,
+        "score_now": 43.4,
         "score_prev": 50.0,
-        "contrib_delta": -1.37
+        "contrib_delta": -2.32
       },
       {
-        "key": "macro",
-        "label": "거시",
-        "icon": "🌎",
-        "score_now": 55.9,
-        "score_prev": 43.2,
-        "contrib_delta": 1.02
+        "key": "korea",
+        "label": "한국경제",
+        "icon": "🇰🇷",
+        "score_now": 52.4,
+        "score_prev": 65.2,
+        "contrib_delta": -1.04
       },
       {
         "key": "technical",
         "label": "기술적",
         "icon": "📈",
-        "score_now": 37.0,
-        "score_prev": 43.6,
-        "contrib_delta": -0.77
+        "score_now": 38.9,
+        "score_prev": 47.1,
+        "contrib_delta": -0.95
+      },
+      {
+        "key": "macro",
+        "label": "거시",
+        "icon": "🌎",
+        "score_now": 56.8,
+        "score_prev": 59.3,
+        "contrib_delta": -0.2
       }
     ]
   },
-  "generated_at": "2026-12-28T17:16:30"
+  "generated_at": "2026-12-29T15:28:06"
 }
